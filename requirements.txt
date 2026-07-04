@@ -1,0 +1,5 @@
+duckdb==0.10.3
+pandas==2.2.2
+pydantic==2.7.1
+rich==13.7.1
+faker==25.0.0
